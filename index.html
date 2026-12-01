@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f6f8">
+    <meta name="description" content="Шпаргалка з кримінального процесу: пошук і короткі відповіді на запитання.">
+    <title>Шпаргалка з кримінального процесу</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">Навчальні матеріали</p>
+        <h1>Кримінальний процес</h1>
+        <p class="intro">Знайдіть тему та відкрийте запитання, щоб переглянути відповідь.</p>
+      </header>
+
+      <section class="library" aria-label="Пошук і список запитань">
+        <div class="toolbar">
+          <label class="search-field">
+            <span class="visually-hidden">Пошук запитань і відповідей</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 4.5 4.5"></path>
+            </svg>
+            <input id="search" type="search" placeholder="Пошук за запитанням або відповіддю…" autocomplete="off">
+          </label>
+
+          <label class="filter-field">
+            <span class="visually-hidden">Фільтр за наявністю відповіді</span>
+            <select id="answer-filter">
+              <option value="all">Усі запитання</option>
+              <option value="answered">З відповіддю</option>
+              <option value="unanswered">Без відповіді</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="list-heading">
+          <p id="result-count" class="result-count" aria-live="polite"></p>
+          <button id="toggle-all" class="text-button" type="button">Розгорнути всі</button>
+        </div>
+
+        <div id="question-list" class="question-list"></div>
+        <p id="empty-state" class="empty-state" hidden>За вашим запитом нічого не знайдено.</p>
+      </section>
+
+      <footer class="page-footer">
+        <p>Матеріали для навчання. Перевіряйте актуальність законодавства.</p>
+      </footer>
+    </main>
+  </body>
+</html>
